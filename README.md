@@ -1,6 +1,4 @@
-# Hi, I'm Alex 👋
-
-I'm the co-founder of **[CostCrunch](https://costcrunch.ai/)**. We turn contractors' supplier invoices into structured pricing data using OCR and LLMs. Before that, I was a software engineer at **Datadog**, where I worked on scaling query engines. I live in Dallas, Texas.
+Currently building **[CostCrunch](https://costcrunch.ai/)**. We turn contractors' supplier invoices into structured pricing data using OCR and LLMs. Before that, I was a software engineer at **Datadog**, where I worked on scaling query engines. I live in Dallas, Texas.
 
 🌐 [alexpreston.org](https://alexpreston.org/) · 💼 [LinkedIn](https://www.linkedin.com/in/alexrpreston/) · ✉️ [alexrpreston@gmail.com](mailto:alexrpreston@gmail.com)
 
